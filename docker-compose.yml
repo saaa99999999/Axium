@@ -48,7 +48,7 @@ services:
       # ==============================
       # 🔑 AUTHENTICATION CONFIGURATION
       # ==============================
-      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-fgr4fe34w2rfTwfe3444234edfewfw4e#f$#wferg23w2DFSdf}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:?required — generate with: openssl rand -base64 32}
       - JWT_ISSUER=${JWT_ISSUER:-your_issuer} # Set this to your desired issuer value
       - JWT_AUDIENCE=${JWT_AUDIENCE:-your_audience} # Set this to your desired audience value
       - JWT_ALLOW_COOKIE_AUTH=${JWT_ALLOW_COOKIE_AUTH:-true}

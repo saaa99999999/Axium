@@ -95,7 +95,7 @@ services:
       - SERVER_COMPRESSION_LEVEL=${SERVER_COMPRESSION_LEVEL:-6}
 
       # Authentication Configuration (JWT)
-      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-Change me!}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:?required — generate with: openssl rand -base64 32}
       - JWT_ISSUER=${JWT_ISSUER:-your_issuer}
       - JWT_AUDIENCE=${JWT_AUDIENCE:-your_audience}
       - JWT_ALLOW_COOKIE_AUTH=${JWT_ALLOW_COOKIE_AUTH:-true}
